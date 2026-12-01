@@ -1,7 +1,7 @@
 [versions]
-tbdLibs = "20261125.1015"
+tbdLibs = "20261201.1510"
 sykepengerGradlePlugins = "20261129.0010"
-sykepengerLibs = "20261120.1340"
+sykepengerLibs = "20261201.1521"
 
 [libraries]
 flyway-postgresql = "org.flywaydb:flyway-database-postgresql:13.13.0"
